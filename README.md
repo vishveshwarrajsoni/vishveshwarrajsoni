@@ -1,29 +1,51 @@
 ## Vishveshwar Raj Soni
 
-I'm building **[Freepol](https://freepol.online)** — a non-profit platform for
-political and societal discourse.
+Student in Calicut, Kerala. I build free, non-profit tools for the things I
+think the internet does badly: arguing well, studying without paying, and
+starting something from nothing.
 
-Most platforms where politics gets discussed aren't places where people argue
+Nothing I make has advertisers, investors or a paywall. That's a design
+decision, not a phase.
+
+---
+
+### [Freepol](https://freepol.online) — *a place to be heard out*
+
+A non-profit platform for political and societal discourse.
+
+Most places where politics gets discussed aren't places where people argue
 with each other. They argue with the worst possible version of each other.
-Freepol is the place I wanted to find instead: every discussion runs on a
-charter of thirteen principles that members vote on, and the rules that matter
-are enforced by the software rather than left to good intentions.
+Freepol is the place I wanted to find instead: every debate runs on a charter
+of thirteen principles that members vote on — steel-man the other side before
+you argue, cite your sources, separate fact from inference, say what would
+change your mind — and the rules that matter are enforced by the software
+rather than left to good intentions. Moderation is transparent, with an audit
+trail.
 
-No advertisers. No side. Just the discussion, taken seriously.
+A place, not a feed. In beta.
 
 **[freepol.online](https://freepol.online)**
 
-<!--
-**vishveshwarrajsoni/vishveshwarrajsoni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### [screwthesat](https://screwthesat.online) — *drill the ones you got wrong*
 
-Here are some ideas to get you started:
+A free digital SAT question bank. 2,000 questions you can filter by domain,
+skill and difficulty, with an explanation for why every wrong answer is
+wrong — not just why the right one is right. No account needed, no adverts,
+no cost, ever.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I prepped for the SAT entirely on free resources. Charging someone else for
+the same thing didn't seem right.
+
+**[screwthesat.online](https://screwthesat.online)**
+
+### [StaFeb](https://stafeb.netlify.app) — *a workspace for early-stage founders*
+
+A free, non-profit workspace for people at the very start of building
+something, before there's a team, funding or a plan anyone else has seen.
+In beta.
+
+**[stafeb.netlify.app](https://stafeb.netlify.app)**
+
+---
+
+<sub>Also found playing chess, or on Valorant as <b>Etro</b>.</sub>
