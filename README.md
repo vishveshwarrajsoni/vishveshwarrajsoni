@@ -44,7 +44,7 @@ A free, non-profit workspace for people at the very start of building
 something, before there's a team, funding or a plan anyone else has seen.
 In beta.
 
-**[stafeb.netlify.app](https://stafeb.netlify.app)**
+**[stafeb.online](https://stafeb.online)**
 
 ---
 
