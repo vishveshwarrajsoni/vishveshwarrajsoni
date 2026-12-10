@@ -1,7 +1,7 @@
 ## Vishveshwar Raj Soni
 
 I'm building **[Freepol](https://freepol.online)** — a non-profit platform for
-political and societal discourse, with Abhijeet Singh as co-founder.
+political and societal discourse.
 
 Most platforms where politics gets discussed aren't places where people argue
 with each other. They argue with the worst possible version of each other.
